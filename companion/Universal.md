@@ -1,4 +1,4 @@
-## Companion: Understanding `universal`
+# Companion/Universal: Understanding `universal`
 
 Universal is originally named Freedeck Universal. For the sake of our brains, I will just refer to it as Universal, as it is in the code.
 

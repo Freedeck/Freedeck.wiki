@@ -1,23 +1,23 @@
-## API: Client | Sockets
+# Develop/API: Client | Sockets
+
 Freedeck communicates with the host through socket.io.
 
 Events are notated like this:  
 `event_name` (Arg1Type Name, Arg2Type Name, etc) - Usage - Type (if applicable!)
 
-### Events | C2S
+## Events | C2S
 
 - `c2s_log` (String a) - Log `a` to the console
 - `c2sd_login` (String password) - Check your password against the set one, then either validate or invalidate session! - `data`
 - `c2sr_login` (String temp_hwid) - Send temporary HWID to the server, asking if can login. - `request`
 - `c2sr_login_cont` (String temp_hwid) - Send HWID to server again to let it know this socket is allowed to login. - `request`
 
-### Events | S2C
+## Events | S2C
 
 - `keypress` ({name, icon?, path?, keys?, uuid}) - This is where the Freedeck magic happens. This takes in direct sound data and checks if it exists. If so, press that button!
 
 - `server_connected` (Boolean useauth, String version) - Tell client if authentication is used, and tell it our server version
 - `set-theme` (String themename) - Set the client's theme. Not using server-side themes (Custom only), anything client-side will be set.
-
 
 - `s2cs_login` (String sessionID, String redirect) - The client has successfully authenticated, thus it saves sessionID, and will redirect itself to `redirect`.
 - `s2ca_login` (String redirect, String login_message, String name)

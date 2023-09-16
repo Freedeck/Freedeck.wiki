@@ -1,8 +1,9 @@
-## API: Web | Endpoints
+# Develop/API: Web | Endpoints
+
 Freedeck communicates with itself through a web server.  
 Thus, it has exposed endpoints (that are not harmful!)
 
-### Endpoints | GET
+## Endpoints | GET
 
 - `/api/dbg` - Get the current "debug" status. Returns a JSON object (in debug mode) `{status: true, msg: "Debug"}`.  
 
@@ -13,7 +14,7 @@ Thus, it has exposed endpoints (that are not harmful!)
 
 - `/api/theme` - Get the current theme. Returns a JSON object (with Default theme enabled) `{theme: "Default"}`
 
-### Endpoints | POST
+## Endpoints | POST
 
 - `/api/upload/icon` - Upload an icon, returns a JSON object `{oldName: "", newName: ""}`
 
