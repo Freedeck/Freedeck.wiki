@@ -1,3 +1,10 @@
 # Freedeck Wiki
 
-[api/Endpoints.md](api endpoints)
+## API
+
+- [Endpoints](api/Endpoints.md)
+- [Sockets & You](api/Sockets.md)
+
+## Companion
+
+- [Understanding `universal`](companion/Universal.md)
