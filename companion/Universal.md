@@ -36,4 +36,4 @@ Now I'll list every key and what it does in the Universal object.
 - `root` (elem): The root element
 - `hasConnected` (bool): Server connection status
 
-Want to know more about the special checks like `isInDebug` or `isDevBranch`? [Check them out here!](Special_Checks.md)
+Want to know more about the special checks like `isInDebug` or `isDevBranch`? [Check them out here!](Special_Checks)

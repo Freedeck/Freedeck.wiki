@@ -2,9 +2,9 @@
 
 ## API
 
-- [Endpoints](api/Endpoints.md)
-- [Sockets & You](api/Sockets.md)
+- [Endpoints](Endpoints)
+- [Sockets & You](Sockets)
 
 ## Companion
 
-- [Understanding `universal`](companion/Universal.md)
+- [Understanding `universal`](Universal)
